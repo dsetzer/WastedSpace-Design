@@ -200,7 +200,7 @@ A Refractory Furnace makes everything a Furnace does in half the time, and takes
 | Freezer | 1 Water | 1 Ice | 9.75 s | 20 kW of power |
 | Electrolyzer | **1 Water** | **2 Hydrogen, 1 Oxygen** | 1 s | **50 kW of power** |
 | Electrolyzer | **1 Heavy water** | **2 Deuterium, 1 Oxygen** | 1 s | **50 kW of power** |
-| Hydroponic | **4 Water** | **1 Wood** | **1 s** | **20 kW of power** |
+| Hydroponic | 4 Water | 1 Wood | 1 s | 20 kW of power |
 | Hydroponic | **2 Water** | **1 Grass** | **1 s** | **20 kW of power** |
 | Xenium Forge | 2 Titanium, 1 Tungsten | 1 Xenium | 120 s | **500 kW of power** |
 | Extractor (tritium) | **1 Spent lithium target rod** | **2 Tritium** | 30 s | **100 kW of power** |
@@ -240,29 +240,13 @@ Uranium, thorium and plutonium are used **as mined**. Rubber and cleat get recip
 | Tungsten | **Wolframite** |
 | Zinc | **Sphalerite** |
 
-## Item sizes
+## Numbers still to decide
 
-| Item | Size |
+| What | Proposal |
 |---|---|
-| Most resources | 2 × 1 × 4 |
-| Sulfur and ruby | 4 × 1 × 1 |
-| Other gems | **4 × 1 × 1** |
-| Cement | 4 × 1 × 4 |
-
-## Rules
-
-These are all proposed.
-
-| Rule | Proposal |
-|---|---|
-| BurnerGenerator | Outdoors, its waste heat goes into the open air and it runs without cooling. In a closed room the heat builds up, so it needs a heatpipe to a radiator outside |
-| Heat Pump | Moves waste heat out of a room or area, through heatpipes, to a radiator or a heat store. It doesn't supply heat to machines. It moves up to 1,000 kW, as in Waste of Space, and uses 1 kW of power for every 2 kW it moves |
-| Waste heat | Machines and weapons heat up while they run, lasers included. A laser turns part of its power into heat in itself, and the rest hits its target |
-| Charcoal | A Kiln makes 1 from 5 wood. A wooden part that burns down leaves less: 1 for every 10 wood it was made from |
-| Growing wood for power | One Hydroponic grows enough wood for its own power and more. Its charcoal, after heating the Kiln, runs almost 4 BurnerGenerators, about 94 kW, and the Hydroponic uses 20 kW |
+| Heat Pump | Moves up to 1,000 kW of heat and uses 1 kW of power for every 2 kW it moves |
 | Hacking Tool on a claim controller | Doubles the attackers' drain while held within 8 studs: 55 minutes from full instead of 2 hours |
-| Hatch | Opens or closes a chute, as a Valve does for a pipe and a Switch for a wire. Closed when placed |
-| RTG | Makes a small, steady amount of power and never runs out |
+| Wooden part that burns down | Leaves 1 charcoal for every 10 wood it was made from. A Kiln makes 1 from 5 |
 | Melted snow | Leaves one water about a third of the time, since snow is about three times ice's volume |
 | Reactor | Holds 4 lithium target rods at once, in and out by chute. A rod is spent after 30 minutes at full output |
 | Nuclear Warhead | Its radiation halves every minute, gone after 10 |
